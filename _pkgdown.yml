@@ -103,6 +103,8 @@ navbar:
   left:
     - icon: fa-home
       href: index.html
+    - text: Coverage
+      href: coverage/index.html
   right:
     - icon: fa-file-code-o 
       text: "functions"
