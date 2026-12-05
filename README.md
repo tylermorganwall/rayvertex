@@ -7,6 +7,7 @@
 
 [![R-CMD-check](https://github.com/tylermorganwall/rayvertex/workflows/R-CMD-check/badge.svg)](https://github.com/tylermorganwall/rayvertex/actions)
 [![R-CMD-check](https://github.com/tylermorganwall/rayvertex/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tylermorganwall/rayvertex/actions/workflows/R-CMD-check.yaml)
+[![Code coverage](https://www.rayvertex.com/coverage/coverage.svg)](https://www.rayvertex.com/coverage/index.html)
 <!-- badges: end -->
 
 <img src="man/figures/cubey.gif" ></img>
